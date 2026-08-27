@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HN Tapetes | Catálogo</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header"><div class="container nav">
+  <a class="logo" href="#inicio">HN <span>Tapetes</span></a>
+  <nav><a href="#inicio">Início</a><a href="#catalogo">Catálogo</a><a href="#categorias">Categorias</a><a href="#contato">Contato</a></nav>
+  <a class="nav-btn" href="#catalogo">Ver catálogo</a>
+</div></header>
+
+<main>
+<section id="inicio" class="hero"><div class="container hero-grid">
+  <div><span class="eyebrow">CATÁLOGO HN TAPETES</span>
+  <h1>Produtos para Sua Loja, <span>do seu jeito.</span></h1>
+  <p>Confira nosso catálogo e fale com a HN Tapetes pelo WhatsApp para consultar preços e disponibilidade.</p>
+  <div class="actions"><a class="btn primary" href="#catalogo">Ver catálogo</a><a class="btn secondary" href="#contato">Falar conosco</a></div></div>
+  <div class="hero-card"><div class="hero-placeholder">ESPAÇO PARA BANNER / LOGO<br><small>troque esta área quando quiser</small></div></div>
+</div></section>
+
+<section id="categorias" class="categories"><div class="container">
+<h2>Encontre o que procura</h2><div class="category-grid">
+<button onclick="filtrar('todos')">Todos</button><button onclick="filtrar('tapete')">Tapetes</button>
+<button onclick="filtrar('nylon')">Nylon</button><button onclick="filtrar('mexicano')">Mexicanos</button>
+<button onclick="filtrar('utilidades')">Utilidades</button><button onclick="filtrar('limpeza')">Limpeza</button>
+</div></div></section>
+
+<section id="catalogo" class="catalog"><div class="container">
+<div class="section-head"><div><span class="eyebrow">PRODUTOS</span><h2>Nosso catálogo</h2></div>
+<input id="search" type="search" placeholder="Buscar produto..." aria-label="Buscar produto"></div>
+<div id="product-grid" class="product-grid"><article class="product-card" data-name="tapete de nylon" data-code="001">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/001.jpg" alt="Tapete de Nylon" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 001<br><small>coloque 001.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#001</span>
+    <h3>Tapete de Nylon</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('001', 'Tapete de Nylon')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="passadeira de nylon" data-code="002">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/002.jpg" alt="Passadeira de Nylon" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 002<br><small>coloque 002.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#002</span>
+    <h3>Passadeira de Nylon</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('002', 'Passadeira de Nylon')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="jogo de nylon" data-code="003">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/003.jpg" alt="Jogo de Nylon" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 003<br><small>coloque 003.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#003</span>
+    <h3>Jogo de Nylon</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('003', 'Jogo de Nylon')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="tapete tira por tira" data-code="004">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/004.jpg" alt="Tapete Tira por Tira" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 004<br><small>coloque 004.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#004</span>
+    <h3>Tapete Tira por Tira</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('004', 'Tapete Tira por Tira')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="passadeira tira por tira" data-code="005">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/005.jpg" alt="Passadeira Tira por Tira" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 005<br><small>coloque 005.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#005</span>
+    <h3>Passadeira Tira por Tira</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('005', 'Passadeira Tira por Tira')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="jogo tira por tira" data-code="006">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/006.jpg" alt="Jogo Tira por Tira" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 006<br><small>coloque 006.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#006</span>
+    <h3>Jogo Tira por Tira</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('006', 'Jogo Tira por Tira')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="tapete mexicano" data-code="007">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/007.jpg" alt="Tapete Mexicano" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 007<br><small>coloque 007.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#007</span>
+    <h3>Tapete Mexicano</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('007', 'Tapete Mexicano')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="passadeira mexicana" data-code="008">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/008.jpg" alt="Passadeira Mexicana" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 008<br><small>coloque 008.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#008</span>
+    <h3>Passadeira Mexicana</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('008', 'Passadeira Mexicana')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="jogo mexicano" data-code="009">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/009.jpg" alt="Jogo Mexicano" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 009<br><small>coloque 009.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#009</span>
+    <h3>Jogo Mexicano</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('009', 'Jogo Mexicano')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="funil pequeno" data-code="010">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/010.jpg" alt="Funil Pequeno" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 010<br><small>coloque 010.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#010</span>
+    <h3>Funil Pequeno</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('010', 'Funil Pequeno')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="cofre médio" data-code="011">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/011.jpg" alt="Cofre Médio" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 011<br><small>coloque 011.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#011</span>
+    <h3>Cofre Médio</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('011', 'Cofre Médio')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="cofre pequeno" data-code="012">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/012.jpg" alt="Cofre Pequeno" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 012<br><small>coloque 012.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#012</span>
+    <h3>Cofre Pequeno</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('012', 'Cofre Pequeno')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="cofre grande" data-code="013">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/013.jpg" alt="Cofre Grande" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 013<br><small>coloque 013.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#013</span>
+    <h3>Cofre Grande</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('013', 'Cofre Grande')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="kit colher bailarina" data-code="014">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/014.jpg" alt="Kit Colher Bailarina" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 014<br><small>coloque 014.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#014</span>
+    <h3>Kit Colher Bailarina</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('014', 'Kit Colher Bailarina')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="porta-filtro 102" data-code="015">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/015.jpg" alt="Porta-filtro 102" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 015<br><small>coloque 015.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#015</span>
+    <h3>Porta-filtro 102</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('015', 'Porta-filtro 102')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="pá de lixo com cabo longo" data-code="016">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/016.jpg" alt="Pá de Lixo com Cabo Longo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 016<br><small>coloque 016.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#016</span>
+    <h3>Pá de Lixo com Cabo Longo</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('016', 'Pá de Lixo com Cabo Longo')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="kit de utensílios" data-code="017">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/017.jpg" alt="Kit de Utensílios" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 017<br><small>coloque 017.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#017</span>
+    <h3>Kit de Utensílios</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('017', 'Kit de Utensílios')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="pá de lixo pequena s/c" data-code="018">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/018.jpg" alt="Pá de Lixo Pequena S/C" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 018<br><small>coloque 018.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#018</span>
+    <h3>Pá de Lixo Pequena S/C</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('018', 'Pá de Lixo Pequena S/C')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="pá de lixo grande s/c" data-code="019">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/019.jpg" alt="Pá de Lixo Grande S/C" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 019<br><small>coloque 019.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#019</span>
+    <h3>Pá de Lixo Grande S/C</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('019', 'Pá de Lixo Grande S/C')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="prato oval" data-code="020">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/020.jpg" alt="Prato Oval" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 020<br><small>coloque 020.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#020</span>
+    <h3>Prato Oval</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('020', 'Prato Oval')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="funil médio" data-code="021">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/021.jpg" alt="Funil Médio" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 021<br><small>coloque 021.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#021</span>
+    <h3>Funil Médio</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('021', 'Funil Médio')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="copo cristal 350 ml" data-code="022">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/022.jpg" alt="Copo Cristal 350 ml" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 022<br><small>coloque 022.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#022</span>
+    <h3>Copo Cristal 350 ml</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('022', 'Copo Cristal 350 ml')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="pote 900 ml" data-code="023">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/023.jpg" alt="Pote 900 ml" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 023<br><small>coloque 023.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#023</span>
+    <h3>Pote 900 ml</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('023', 'Pote 900 ml')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="desentupidor wc com cabo de madeira" data-code="024">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/024.jpg" alt="Desentupidor WC com Cabo de Madeira" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 024<br><small>coloque 024.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#024</span>
+    <h3>Desentupidor WC com Cabo de Madeira</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('024', 'Desentupidor WC com Cabo de Madeira')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="prato quadrado" data-code="025">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/025.jpg" alt="Prato Quadrado" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 025<br><small>coloque 025.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#025</span>
+    <h3>Prato Quadrado</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('025', 'Prato Quadrado')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="copo cristal 500 ml" data-code="026">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/026.jpg" alt="Copo Cristal 500 ml" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 026<br><small>coloque 026.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#026</span>
+    <h3>Copo Cristal 500 ml</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('026', 'Copo Cristal 500 ml')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="suporte para botijão" data-code="027">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/027.jpg" alt="Suporte para Botijão" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 027<br><small>coloque 027.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#027</span>
+    <h3>Suporte para Botijão</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('027', 'Suporte para Botijão')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="kit cabide adulto" data-code="028">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/028.jpg" alt="Kit Cabide Adulto" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 028<br><small>coloque 028.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#028</span>
+    <h3>Kit Cabide Adulto</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('028', 'Kit Cabide Adulto')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="kit cabide infantil" data-code="029">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/029.jpg" alt="Kit Cabide Infantil" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 029<br><small>coloque 029.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#029</span>
+    <h3>Kit Cabide Infantil</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('029', 'Kit Cabide Infantil')">Pedir pelo WhatsApp</button>
+  </div>
+</article>
+<article class="product-card" data-name="bandeja retangular" data-code="030">
+  <div class="photo-placeholder">
+    <img src="imagens/produtos/030.jpg" alt="Bandeja Retangular" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <span>FOTO 030<br><small>coloque 030.jpg aqui</small></span>
+  </div>
+  <div class="product-info">
+    <span class="code">#030</span>
+    <h3>Bandeja Retangular</h3>
+    <p class="price">Preço a definir</p>
+    <button class="whatsapp" onclick="pedirWhatsApp('030', 'Bandeja Retangular')">Pedir pelo WhatsApp</button>
+  </div>
+</article></div>
+</div></section>
+
+<section id="contato" class="contact"><div class="container contact-box">
+<div><span class="eyebrow">CONTATO</span><h2>Gostou de algum produto?</h2><p>Envie uma mensagem pelo WhatsApp e informe o código do produto. O preço pode ser consultado diretamente com a HN Tapetes.</p></div>
+<a class="btn primary" href="#" onclick="abrirWhatsAppGeral();return false;">Falar no WhatsApp</a>
+</div></section>
+</main>
+<footer><div class="container"><strong>HN Tapetes</strong><span>Catálogo online • © 2026</span></div></footer>
+<script src="script.js"></script>
+</body></html>
