@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = "11 948957030"; // COLOQUE AQUI O NÚMERO COM DDD, ex.: 
+const WHATSAPP_NUMBER = " +55 11948957030"; // 11948957030, ex.: 
 const search = document.getElementById("search");
 const cards = [...document.querySelectorAll(".product-card")];
 
